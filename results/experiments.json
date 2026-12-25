@@ -1,0 +1,65 @@
+{
+  "textbook_routes_from_u": {
+    "u": {
+      "v": [
+        "v",
+        2
+      ],
+      "w": [
+        "x",
+        3
+      ],
+      "x": [
+        "x",
+        1
+      ],
+      "y": [
+        "x",
+        2
+      ],
+      "z": [
+        "x",
+        4
+      ]
+    }
+  },
+  "count_to_infinity_chain": {
+    "plain": {
+      "rounds_to_converge": 16,
+      "messages": 34,
+      "transient_loop": true
+    },
+    "split_horizon": {
+      "rounds_to_converge": 2,
+      "messages": 6,
+      "transient_loop": false
+    },
+    "poisoned_reverse": {
+      "rounds_to_converge": 3,
+      "messages": 8,
+      "transient_loop": false
+    }
+  },
+  "triangle_with_stub": {
+    "plain": {
+      "rounds_to_converge": 16
+    },
+    "split_horizon": {
+      "rounds_to_converge": 15
+    },
+    "poisoned_reverse": {
+      "rounds_to_converge": 16
+    }
+  },
+  "random_networks": {
+    "networks": 30,
+    "routers": 20,
+    "links": 34,
+    "all_routes_agree": true,
+    "mean_ls_initial_messages": 980,
+    "mean_dv_initial_rounds": 5.9,
+    "mean_ls_failure_messages": 94,
+    "mean_dv_failure_rounds": 6.4,
+    "mean_dv_failure_messages": 488.4
+  }
+}
